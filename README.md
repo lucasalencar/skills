@@ -68,6 +68,7 @@ skills/
 | [hunk-review](skills/hunk-review/SKILL.md) | Interact with live Hunk diff review sessions via CLI. Inspects review focus, navigates files and hunks, and adds inline review comments for interactive diff review. |
 | [implement-task](skills/implement-task/SKILL.md) | Implement a task with test-driven development, iterative branch review, and a pull request. |
 | [iterative-implementation](skills/iterative-implementation/SKILL.md) | Coordinate dependency-ordered Jira tasks through isolated subagents, worktrees, branches, and Pull Requests. |
+| [markdown-to-google-docs](skills/markdown-to-google-docs/SKILL.md) | Convert Markdown into editable Google Docs while preserving diagrams and evaluating large tables. |
 | [open-pr](skills/open-pr/SKILL.md) | Create a new pull request based on the changes in the current branch, following repository PR templates and conventions. |
 | [orchestration-session](skills/orchestration-session/SKILL.md) | Coordinate a request exclusively through delegated subagents. |
 | [pr-comment-writing](skills/pr-comment-writing/SKILL.md) | Define how to write concise Pull Request comments and replies. |
