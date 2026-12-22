@@ -63,6 +63,7 @@ skills/
 | [branch-review-loop](skills/branch-review-loop/SKILL.md) | Iteratively review and improve branch changes until no actionable findings remain. |
 | [commit](skills/commit/SKILL.md) | Check, split, commit, and optionally push focused changes safely. |
 | [debug-local-servers](skills/debug-local-servers/SKILL.md) | Investigate local development servers through their tmux pane logs. |
+| [decision-matrix](skills/decision-matrix/SKILL.md) | Compare options by priority, explain trade-offs and flag blockers and open questions. |
 | [gitea-cmd-instructions](skills/gitea-cmd-instructions/SKILL.md) | Work with Gitea via the tea CLI, especially posting inline PR review comments. |
 | [hunk-review](skills/hunk-review/SKILL.md) | Interact with live Hunk diff review sessions via CLI. Inspects review focus, navigates files and hunks, and adds inline review comments for interactive diff review. |
 | [implement-task](skills/implement-task/SKILL.md) | Implement a task with test-driven development, iterative branch review, and a pull request. |

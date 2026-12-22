@@ -1,0 +1,4 @@
+interface:
+  display_name: "Decision Matrix"
+  short_description: "Compare options by priority, trade-offs and blockers"
+  default_prompt: "Use $decision-matrix to compare the options we discussed, prioritize the criteria and highlight blockers and open questions."
